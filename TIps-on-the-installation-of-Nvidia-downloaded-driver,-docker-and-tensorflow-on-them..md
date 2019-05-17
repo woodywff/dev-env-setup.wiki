@@ -6,7 +6,7 @@ On Mi-laptop, Ubuntu16.04(64bit), GTX1060(notebook)
 - $ sudo apt-get purge nvidia* <p> 
   (for .run installed driver) $ sudo sh ./xxx.run --uninstall
 - $ sudo service lightdm stop
-- (option maybe) $ sudo init 3
+- (optional maybe) $ sudo init 3
 - $ sudo sh ./xxx.run -no-x-check -no-nouveau-check -no-opengl-files<p>
   (ignore the first warning page by clicking Yes, and choose No for the X configuration modification question.)
 - $ sudo service lightdm start
